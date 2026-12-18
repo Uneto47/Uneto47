@@ -1,4 +1,4 @@
-<img src="./assets/table.svg" width="100%" alt="Unaldo Neto · Engenheiro de Software · Sergipe, SE">
+<img src="./assets/table.svg" width="100%" alt="Unaldo Neto · Engenheiro de Software · Sergipe, SE"><img src="./assets/hero.gif" width="100%" alt="Personagens do portfólio passando">
 
 <p align="center">
   Engenharia de software aplicada a sistemas distribuídos, APIs e integrações. Transformo requisitos em código confiável, observável e manutenível.
@@ -13,7 +13,7 @@
 
 <h3>Frontend</h3>
 
-<table width="100%" border="0" cellpadding="2" cellspacing="0">
+<table width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
   <tr>
     <td width="20%" align="center"><img src="./assets/tools/react.svg" width="128" alt="React"><br><sub>React</sub></td>
     <td width="20%" align="center"><img src="./assets/tools/vue.svg" width="128" alt="Vue.js"><br><sub>Vue.js</sub></td>
@@ -25,7 +25,7 @@
 
 <h3>Backend e APIs</h3>
 
-<table width="100%" border="0" cellpadding="2" cellspacing="0">
+<table width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
   <tr>
     <td width="20%" align="center"><img src="./assets/tools/dotnet.svg" width="128" alt=".NET"><br><sub>.NET</sub></td>
     <td width="20%" align="center"><img src="./assets/tools/aspnet.svg" width="128" alt="ASP.NET Core"><br><sub>ASP.NET Core</sub></td>
@@ -37,7 +37,7 @@
 
 <h3>Dados e mensageria</h3>
 
-<table width="100%" border="0" cellpadding="2" cellspacing="0">
+<table width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
   <tr>
     <td width="20%" align="center"><img src="./assets/tools/sqlserver.svg" width="128" alt="SQL Server"><br><sub>SQL Server</sub></td>
     <td width="20%" align="center"><img src="./assets/tools/postgres.svg" width="128" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
@@ -49,7 +49,7 @@
 
 <h3>Machine learning e IA</h3>
 
-<table width="100%" border="0" cellpadding="2" cellspacing="0">
+<table width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
   <tr>
     <td width="20%" align="center"><img src="./assets/tools/python.svg" width="128" alt="Python"><br><sub>Python</sub></td>
     <td width="20%" align="center"><img src="./assets/tools/numpy.svg" width="128" alt="NumPy"><br><sub>NumPy</sub></td>
@@ -61,7 +61,7 @@
 
 <h3>Infraestrutura e ferramentas</h3>
 
-<table width="100%" border="0" cellpadding="2" cellspacing="0">
+<table width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
   <tr>
     <td width="20%" align="center"><img src="./assets/tools/docker.svg" width="128" alt="Docker"><br><sub>Docker</sub></td>
     <td width="20%" align="center"><img src="./assets/tools/harbor.svg" width="128" alt="Harbor"><br><sub>Harbor</sub></td>
