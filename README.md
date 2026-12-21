@@ -75,6 +75,3 @@
 <p align="center">
   <img width="100%" src="https://github-readme-stats-fast.vercel.app/api?username=Uneto47&amp;locale=pt-br&amp;bg_color=070b14&amp;title_color=22d3ee&amp;text_color=e6f1ff&amp;icon_color=ff2e88&amp;border_color=16243a&amp;border_radius=12&amp;disable_animations=true&amp;card_width=800&amp;show_icons=true&amp;include_all_commits=true&amp;hide=contribs&amp;hide_rank=true&amp;custom_title=Atividade%20no%20GitHub" alt="Commits, estrelas, pull requests e issues de Uneto47">
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Uneto47&amp;locale=pt-br&amp;bg_color=070b14&amp;title_color=22d3ee&amp;text_color=e6f1ff&amp;icon_color=ff2e88&amp;border_color=16243a&amp;border_radius=12&amp;disable_animations=true&amp;card_width=800&amp;layout=compact&amp;langs_count=6&amp;custom_title=Linguagens%20mais%20usadas" alt="Linguagens mais usadas por Uneto47">
-</p>
