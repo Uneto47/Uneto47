@@ -7,7 +7,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/unaldo-neto/"><img src="./assets/linkedin.svg" width="24" align="absmiddle" alt=""> LinkedIn</a> &nbsp; · &nbsp;
   <a href="https://portfolio-un.vercel.app/"><img src="./assets/portfolio.svg" width="24" align="absmiddle" alt=""> Portfólio</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Uneto47"><img src="./assets/github.svg" width="24" align="absmiddle" alt=""> GitHub</a> &nbsp; · &nbsp;
   <a href="mailto:unaneto47@gmail.com"><img src="./assets/email.svg" width="24" align="absmiddle" alt=""> E-mail</a>
 </p>
 
